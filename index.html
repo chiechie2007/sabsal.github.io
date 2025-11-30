@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Login Form -->
+        <div id="login-box" class="box">
+            <h2>Login</h2>
+            <input type="text" id="username" placeholder="Username" required>
+            <input type="password" id="password" placeholder="Password" required>
+            <button onclick="login()">Log In</button>
+        </div>
+
+        <!-- Portfolio Page -->
+        <div id="portfolio-box" class="box hidden">
+            <h1>My Portfolio</h1>
+            <p>Hello, My name is Kitchie Sabsal!</p>
+            
+            <!-- Portfolio Image -->
+            <div class="portfolio-image">
+                <img src="https://scontent.fmnl4-4.fna.fbcdn.net/v/t39.30808-6/590284862_1367874811641266_3865607812944065682_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeE163iJMPrD4GdUmtsrR6VOiDErf0hrewyIMSt_SGt7DGbUK09vMcCbPSSBjV67aNnAhGU09tI17U1MC9Jx2ZcE&_nc_ohc=sOWQU52N3UgQ7kNvwF2iuk3&_nc_oc=Adk8LnxKHhVkXn07CD4EPl1b21ZEvBqtZFFdZyymXF_FdH7l1Q7poDmDxAFiL2ygHfk&_nc_zt=23&_nc_ht=scontent.fmnl4-4.fna&_nc_gid=y9X7062vY9JDdLAD0fszeg&oh=00_AfgXJy9ZPwh0KXCYEHWR0w2vBpVWXB5Pl_nEz2MULiEBeA&oe=69320B99" alt="Portfolio Image">
+            </div>
+
+            <!-- About Me Section -->
+            <div class="about-me">
+                <h2>About Me</h2>
+            <p><b>Name:</b> Kitchie C. Sabsal</p>
+            <p><b>Age:</b> 18</p>
+            <p><b>Birthday:</b> July 7, 2007</p>
+            <p><b>Address:</b> Purok-1 Brgy. 1 Asis Sabang  Agusan Del Norte</p>
+            <p><b>Email:</b> kitchie.sabsal@csucc.edu.ph</p>
+            <p><b>Contact Number:</b> 0947-324-2674</p>
+            <p><b>Course:</b>  Bachelor of Science in Information Technology</p>
+            <p><b>School:</b> Caraga State University - Cabadbaran Campus</p>
+            </div>
+
+            <button onclick="logout()">Log Out</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
